@@ -1,0 +1,105 @@
+.usuarios-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    background: white;
+    min-height: calc(100vh - 200px);
+    border: 3px solid #60a5fa;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.page-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: #1e293b;
+    margin: 0;
+    flex: 1;
+}
+
+.tabs-navigation {
+    display: flex;
+    background: #7BC47F;
+    border-bottom: 1px solid #A7C7E7;
+    margin-bottom: 0;
+}
+
+.tab-link {
+    padding: 12px 24px;
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    border-right: 1px solid #60a5fa;
+    transition: background-color 0.2s ease;
+}
+
+.btns {
+    display: inline-block;
+    padding: 10px 12px;
+    margin: 5px;
+    text-decoration: none;
+    color: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    color: #000000;
+    background-color: #7BC47F;
+    border: 1px solid #000000;
+}
+
+
+.main-content {
+    padding: 20px;
+    background: #f8fafc;
+    min-height: 400px;
+}
+
+
+.table-container {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.usuarios-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.usuarios-table th {
+    background: #f1f5f9;
+    padding: 12px;
+    text-align: left;
+    font-weight: bold;
+    color: #374151;
+    border-bottom: 1px solid #dde5f0;
+    border-right: 1px solid #d2d9e0;
+}
+
+.usuarios-table th:last-child {
+    border-right: none;
+}
+
+.usuarios-table td {
+    padding: 12px;
+    border-bottom: 1px solid #dde5f0;
+    border-right: 1px solid #d2d9e0;
+    color: #6b7280;
+}
+
+.usuarios-table td:last-child {
+    border-right: none;
+}
+
+.usuarios-table tbody tr:hover {
+    background: #f9fafb;
+}
+
+.usuarios-table tbody tr:last-child td {
+    border-bottom: none;
+}

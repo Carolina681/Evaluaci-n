@@ -1,0 +1,119 @@
+
+.personas-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    background: white;
+    min-height: calc(100vh - 200px);
+    border: 3px solid #1e40af;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.tabs-navigation {
+    display: flex;
+    background: #8b5cf6;
+    border-bottom: 1px solid #7c3aed;
+    margin-bottom: 0;
+}
+
+.tab-link {
+    padding: 12px 24px;
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    border-right: 1px solid #7c3aed;
+    transition: background-color 0.2s ease;
+}
+
+.main-content {
+    padding: 20px;
+    background: #f8fafc;
+    min-height: 400px;
+}
+
+.table-container {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.personas-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.personas-table th {
+    background: #f1f5f9;
+    padding: 12px;
+    text-align: left;
+    font-weight: bold;
+    color: #374151;
+    border-bottom: 1px solid #e2e8f0;
+    border-right: 1px solid #e2e8f0;
+}
+
+.personas-table th:last-child {
+    border-right: none;
+}
+
+.personas-table td {
+    padding: 12px;
+    border-bottom: 1px solid #e2e8f0;
+    border-right: 1px solid #e2e8f0;
+    color: #6b7280;
+}
+
+.personas-table td:last-child {
+    border-right: none;
+}
+
+.personas-table tbody tr:hover {
+    background: #f9fafb;
+}
+
+.personas-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+}
+
+
+.btn-add {
+    display: inline-block;
+    padding: 10px 10px;
+    background: #7faec9;
+    color: #312e2e;
+    text-decoration: none;
+    border-radius: 6px;
+    border: 1px solid #27335a;
+    font-weight: 600;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, .1);
+    transition: transform .02s ease, background-color .2s ease, box-shadow .2s ease;
+}
+
+
+.btn-add:active {
+    transform: translateY(1px);
+}
+
+.btns {
+    display: inline-block;
+    padding: 10px 12px;
+    margin: 5px;
+    text-decoration: none;
+    color: #000000;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: #8b5cf6;
+    border: 1px solid #000000;
+}
+

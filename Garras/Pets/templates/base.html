@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Veteriaria garritas felices{% endblock %}</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'Pets/index.css'%}">
+    <link rel="icon" href="{% static '../static/img/logo.png'%}" type="image/x-icon">
+    {% block extra_css %}{% endblock %}
+</head>
+
+<body>
+    <div class="main-container">
+        <div class="header">
+                <img class="logo" src="{% static 'img/logo.png' %}" alt="Logo">
+                <div class="logo-text"></div>
+            <div class="title">
+                {% block header_title %}Veterinaria garritas felices{% endblock %}
+            </div>
+        </div>
+
+        {% block main %}
+            <main>
+            ...
+            </main>
+        {% endblock %}
+
+        <div class="footer">
+            <div class="contact-info">Llámanos al +57 325 871 5201</div>
+            <div class="contact-info">Escríbenos al GarritasFelices@gmail.com</div>
+            <div>
+                <div class="footer-logo">
+                    <img src="{% static 'img/logo.png' %}" alt="Logo Proyecto" class="logo-img">
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    {% block extra_js %}{% endblock %}
+</body>
+
+</html>

@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'Pets/home.css' %}">
+{% endblock %}
+
+{% block main %}
+<main>
+    <div class="home-container">
+        <aside class="sidebar">
+            <ul>
+                <li><a href="{% url 'inicio' %}">Inicio</a></li>
+                <li><a href="{% url 'cargos' %}">Cargos</a></li>
+                <li><a href="{% url 'personas' %}">Personas</a></li>
+                <li><a href="{% url 'usuarios' %}">Usuarios</a></li>
+                <li><form action="{% url 'logout' %}" method="post" style="display:inline;">
+                    {% csrf_token %}
+                    <button class="logout-button" type="submit" style="background:none;border:none;color:#844cae;cursor:pointer;"><strong>Cerrar sesión</strong></button>
+                </form></li>
+            </ul>
+        </aside>
+
+        <section class="content">
+            <h2>Contenido</h2>
+            <div class="image-box">
+                <img class="logo" src="{% static 'img/VeterinarioPerro.avif' %}" alt="Atendiendo perro">
+                <img class="logo" src="{% static 'img/VeterinarioPerrito.jpg' %}" alt="Atendiendo perrito">
+                <img class="logo" src="{% static 'img/VetPer.jpg' %}" alt="Atendiendo perrito">
+            </div>
+        </section>
+
+        <section class="mision">
+            <h2>Misión</h2>
+            <p>
+                En garritas felices, nos dedicamos a proporcionar atención médica de calidad, 
+                compasiva y personalizada a cada animalito que llega a nuestras instalaciones. 
+                Nuestro equipo de profesionales altamente capacitados trabaja con amor y dedicación 
+                para garantizar la salud y el bienestar de tus mascotas, ofreciendo un ambiente seguro 
+                y confiable para su cuidado.
+            </p>
+        </section>
+
+        <section class="vision">
+            <h2>Visión</h2>
+            <p>
+                Ser reconocidos como la clínica veterinaria líder en la comunidad, destacándonos por 
+                nuestro compromiso con el bienestar animal, la innovación en nuestros tratamientos y la 
+                educación continua para dueños de mascotas. Aspiramos a ser un referente de confianza, 
+                donde cada animalito reciba el mejor cuidado y cada cliente se sienta parte de nuestra familia.
+            </p>
+        </section>
+    </div>
+</main>
+{% endblock %}
