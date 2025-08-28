@@ -54,12 +54,6 @@ def editar_cargo(request, pk):
     return render(request, "cargo_form.html", {"form": form, "accion": "Editar"})
 
 
-def eliminar_cargo(request, pk):
-    cargo = get_object_or_404(Tipo, pk=pk)
-    if request.method == "POST":
-        cargo.delete()
-        return redirect("cargos")
-    return render(request, "confirmar_eliminar.html", {"cargo": cargo})
 
 
 # ~~~~~~~~~~~~~~~~ Personas ~~~~~~~~~~~~~~~~
@@ -89,14 +83,6 @@ def editar_persona(request, id_persona):
     else:
         form = PersonaForm(instance=persona)
     return render(request, "persona_form.html", {"form": form, "action": "Editar"})
-
-
-def eliminar_persona(request, id_persona):
-    persona = get_object_or_404(Persona, id_persona=id_persona)
-    if request.method == "POST":
-        persona.delete()
-        return redirect("personas")
-    return render(request, "persona_confirm_delete.html", {"persona": persona})
 
 
 # ~~~~~~~~~~~~~~~~ Usuarios ~~~~~~~~~~~~~~~~
@@ -138,3 +124,47 @@ def eliminar_usuario(request, id_persona, id_tipo):
 # ~~~~~~~~~~~~~~~~ Home ~~~~~~~~~~~~~~~~
 def home(request):
     return render(request, 'home.html')
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# ~~~~~~~~~~~~~~~~ Pendientes por añadir ~~~~~~~~~~~~~~~~
+
+
+def eliminar_cargo(request, pk):
+    cargo = get_object_or_404(Tipo, pk=pk)
+    if request.method == "POST":
+        cargo.delete()
+        return redirect("cargos")
+    return render(request, "cargo_eliminar.html", {"cargo": cargo})
+
+
+
+
+def eliminar_persona(request, id_persona):
+    persona = get_object_or_404(Persona, id_persona=id_persona)
+    if request.method == "POST":
+        persona.delete()
+        return redirect("personas")
+    return render(request, "persona_eliminar.html", {"persona": persona})
